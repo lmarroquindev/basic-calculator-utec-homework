@@ -2,6 +2,12 @@
 
 Aplicación de escritorio desarrollada en C# con Windows Forms como parte de una práctica universitaria. Permite realizar las cuatro operaciones matemáticas básicas (suma, resta, multiplicación y división) ingresando dos números. Incluye validación de campos con mensajes de error visuales y manejo del caso de división entre cero.
 
+## Tecnologías utilizadas
+
+- **Lenguaje:** C#
+- **Framework:** .NET 8.0 (Windows)
+- **UI:** Windows Forms
+
 ---
 
 ## Datos del estudiante
